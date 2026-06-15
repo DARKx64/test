@@ -1,0 +1,65 @@
+﻿<UserControl x:Class="DemoHuynya.UI.UC.UC_Product"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:DemoHuynya.UI.UC"
+             mc:Ignorable="d" 
+             d:DesignHeight="200" d:DesignWidth="800" Margin="10">
+    <Border BorderThickness="2" BorderBrush="Black" >
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="201*"/>
+                <ColumnDefinition Width="388*"/>
+                <ColumnDefinition Width="94*"/>
+                <ColumnDefinition Width="113*"/>
+            </Grid.ColumnDefinitions>
+
+            <Border Grid.Column="0" BorderThickness="2" BorderBrush="Black" Margin="5,5,5,5">
+                <Image Grid.Column="0" Source="/Resources/picture.png" Margin="10"/>
+            </Border>
+
+            <Border Grid.Column="1" Margin="5,5,5,5" BorderThickness="1" BorderBrush="Black">
+                <StackPanel  Orientation="Vertical" Margin="5">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock x:Name="tb_category" Text="{Binding Category.Name}"/>
+                        <TextBlock Text=" | "/>
+                        <TextBlock x:Name="tb_name" Text="{Binding NameProduct.Name}"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="Описание товара: "/>
+                        <TextBlock x:Name="tb_description" TextWrapping="Wrap" Text="{Binding Description}"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="Производитель: "/>
+                        <TextBlock x:Name="tb_supplier" Text="{Binding Supplier.Name}"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="Поставщик: "/>
+                        <TextBlock x:Name="tb_manufacturer" Text="{Binding Manufacturer.Name}"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="Цена: "/>
+                        <TextBlock x:Name="tb_cost" Text="{Binding Coast}"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="Еденица измерения: "/>
+                        <TextBlock x:Name="tb_measure" Text="{Binding Measurement.Name}"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="Количество на складе: "/>
+                        <TextBlock x:Name="tb_inStock" Text="{Binding InStock}"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+
+            <Border Grid.Column="2" BorderThickness="2" BorderBrush="Black" Margin="5,5,2,5">
+                <TextBlock VerticalAlignment="Center" HorizontalAlignment="Center" x:Name="tb_discount" Text="{Binding Discount}"/>
+            </Border>
+
+            <Button Grid.Column="3" Margin="5,5,5,5" Content="Редактирование"/>
+
+        </Grid>
+    </Border>
+
+</UserControl>

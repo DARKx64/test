@@ -1,0 +1,20 @@
+﻿<Window x:Class="DemoHuynya.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DemoHuynya"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="600"
+        ResizeMode="NoResize" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <StackPanel Width="300" VerticalAlignment="Center" HorizontalAlignment="Center">
+            <TextBlock FontSize="20" Text="Логин:"></TextBlock>
+            <TextBox FontSize="20" x:Name="tb_login"/>
+            <TextBlock FontSize="20" Text="Пароль:"></TextBlock>
+            <PasswordBox FontSize="20" x:Name="tb_pasword"/>
+            <TextBlock FontSize="20"></TextBlock>
+            <Button Height="30" Content="Войти" x:Name="btn_login" Click="btn_login_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
