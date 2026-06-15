@@ -6,6 +6,8 @@
         xmlns:local="clr-namespace:DemoHuynya.UI.Wnd"
         mc:Ignorable="d"
         Title="Wnd76" Height="450" Width="800">
+    
+    <!--завупа-->
     <Grid Margin="10">
         <StackPanel>
             <TextBlock FontSize="20" Text="Артикул:"></TextBlock>
